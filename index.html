@@ -690,6 +690,8 @@ body { font-family: var(--mono); }
 .chal3.solved .chal-p { display: none; }
 .chal3.solved .chal-t { margin-bottom: 6px; }
 .chal3.solved #c3WinP strong { font-size: clamp(26px, 2.9vw, 38px); }
+/* frase final del desafío 3: mismo tamaño que el resto */
+#c3WinP strong, .chal3.solved #c3WinP strong { display: block; margin-top: 4px; font: inherit; font-weight: 400; letter-spacing: inherit; line-height: inherit; color: inherit; text-shadow: none; text-wrap: wrap; }
 
 </style>
 </head>
@@ -1218,7 +1220,7 @@ window.MISION = {
       "Cortos y largos son puntos y rayas: es código Morse. La tabla te ayuda a traducir.",
       "Son dos palabras: un deseo de cumpleaños y el recorrido de un cuerpo alrededor de otro."
     ],
-    victoria: { titulo: "Message decoded", texto: "Otro año completando una vuelta al Sol.", destacado: "En la inmensidad del espacio-tiempo, qué alegría compartir un planeta y una época contigo.", boton: "CONTINUAR" }
+    victoria: { titulo: "Message decoded", texto: "Otro año completando una vuelta al Sol.", destacado: "Qué suerte que nuestras órbitas se cruzaran.", boton: "CONTINUAR" }
   },
 
   desafio4: {
